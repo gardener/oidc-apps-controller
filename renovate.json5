@@ -2,7 +2,7 @@
   $schema: 'https://docs.renovatebot.com/renovate-schema.json',
   extends: [
     'config:recommended',
-    'helpers:pinGitHubActionDigests',
+    'github>gardener/ci-infra//config/renovate/recommended.json5',
   ],
   labels: [
     'kind/enhancement',
